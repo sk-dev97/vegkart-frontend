@@ -1,0 +1,207 @@
+/* Profile/account form and its responsive/dark-mode rules */
+
+/* =========================================
+   VEGKART LOGIN & SIGNUP TYPOGRAPHY FIX
+========================================= */
+
+.auth-page,
+.auth-page * {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.auth-brand,
+.auth-heading h1 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Heading */
+.auth-heading h1 {
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.auth-heading p {
+  font-size: 14px;
+}
+
+/* Tabs */
+.auth-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  padding: 5px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  background: #f0f5ef;
+}
+
+.auth-tabs button {
+  padding: 11px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #526052;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-tabs button.active {
+  background: white;
+  color: #24763b;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+/* Form fields */
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.auth-field > label {
+  color: #344b37;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.auth-input-wrap input {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.auth-input-wrap input::placeholder {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+}
+
+/* Password visibility */
+.auth-password-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 5px;
+  border: none;
+  background: transparent;
+  color: #638066;
+  cursor: pointer;
+}
+
+/* Field row */
+.auth-field-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* Profile picture */
+.auth-picture-title {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.auth-picture-upload p {
+  margin: 3px 0 0;
+  color: #748074;
+  font-size: 12px;
+}
+
+/* Submit button */
+.auth-submit {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Guest button */
+.auth-guest-button {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #cbdcc9;
+  border-radius: 12px;
+  background: transparent;
+  color: #26753a;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.auth-guest-button:hover {
+  background: #f0f8ee;
+}
+
+/* Login / signup switch */
+.auth-switch-text {
+  margin: 22px 0;
+  text-align: center;
+  color: #647568;
+  font-size: 13px;
+}
+
+.auth-switch-text button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #278040;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Terms and privacy */
+.auth-terms {
+  margin: 0;
+  color: #7b897a;
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Messages */
+.auth-message {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .auth-field-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dark mode */
+html[data-theme="dark"] .auth-field > label {
+  color: #dcfce7;
+}
+
+html[data-theme="dark"] .auth-tabs {
+  background: #102218;
+}
+
+html[data-theme="dark"] .auth-tabs button {
+  color: #c0d8c6;
+}
+
+html[data-theme="dark"] .auth-tabs button.active {
+  background: #315b3e;
+  color: #dcfce7;
+}
+
+html[data-theme="dark"] .auth-guest-button {
+  border-color: #42694b;
+  color: #bbf7d0;
+}
+
+html[data-theme="dark"] .auth-switch-text,
+html[data-theme="dark"] .auth-terms,
+html[data-theme="dark"] .auth-picture-upload p {
+  color: #b7cbbb;
+}

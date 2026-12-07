@@ -1,0 +1,272 @@
+/* Premium footer and responsive footer rules */
+
+/* =====================================
+   VegKart premium footer
+===================================== */
+
+.site-footer {
+  margin-top: 60px;
+  color: #e7f0e5;
+  background: #143b26;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 0.85fr 1fr 1.45fr;
+  gap: 32px;
+  padding-top: 55px;
+  padding-bottom: 48px;
+}
+
+.footer-brand-column,
+.footer-links-column,
+.footer-map-column {
+  min-width: 0;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 28px;
+  font-weight: 850;
+  text-decoration: none;
+  letter-spacing: -0.7px;
+}
+
+.footer-logo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  color: #183f25;
+  background: #c6ed9c;
+}
+
+.footer-description {
+  max-width: 300px;
+  margin: 20px 0;
+  color: #bfd0bd;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.footer-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #d9e6d6;
+  font-size: 12px;
+  line-height: 1.7;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.footer-contact-item svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #b9e58f;
+}
+
+.footer-contact-item[href]:hover {
+  color: #c6ed9c;
+}
+
+.footer-links-column h3,
+.footer-map-column h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 22px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.footer-links-column h3::after {
+  display: block;
+  width: 25px;
+  height: 2px;
+  margin-left: 2px;
+  background: #a6d77c;
+  content: "";
+}
+
+.footer-links-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links-column li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #c2d2bf;
+  font-size: 12px;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-links-column li a svg {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links-column li a:hover {
+  color: #c6ed9c;
+  transform: translateX(3px);
+}
+
+.footer-links-column li a:hover svg {
+  opacity: 1;
+}
+
+.footer-map-column h3 {
+  margin-bottom: 10px;
+}
+
+.footer-map-column h3 svg {
+  flex-shrink: 0;
+  color: #c6ed9c;
+}
+
+.footer-map-column > p {
+  margin: 0 0 15px;
+  color: #bfd0bd;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.footer-map {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  background: #e7eee4;
+}
+
+.footer-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.footer-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 14px;
+  color: #c6ed9c;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-map-link:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  background: #10331f;
+}
+
+.footer-bottom-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding-top: 19px;
+  padding-bottom: 19px;
+}
+
+.footer-bottom-content p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: #b8cbb5;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.footer-bottom-content svg {
+  color: #c6ed9c;
+}
+
+/* Laptop and tablet */
+@media (max-width: 1100px) {
+  .footer-main {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 38px 28px;
+  }
+
+  .footer-brand-column {
+    grid-column: span 2;
+  }
+
+  .footer-map-column {
+    grid-column: span 2;
+  }
+
+  .footer-map {
+    height: 240px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .site-footer {
+    margin-top: 40px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+    padding-top: 38px;
+    padding-bottom: 35px;
+  }
+
+  .footer-brand-column,
+  .footer-map-column {
+    grid-column: 1 / -1;
+  }
+
+  .footer-description {
+    max-width: 100%;
+  }
+
+  .footer-map {
+    height: 230px;
+  }
+
+  .footer-bottom-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-links-column li a,
+  .footer-links-column li a svg {
+    transition: none;
+  }
+}
+

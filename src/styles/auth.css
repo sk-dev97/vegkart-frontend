@@ -1,0 +1,168 @@
+/* Login and signup form foundations */
+
+/*------------------- VegKart login and signup--------------------- */
+
+.auth-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+  background: var(--background, #f3f8f0);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 36px;
+  border: 1px solid #dce8d8;
+  border-radius: 24px;
+  background: var(--card-background, #ffffff);
+  box-shadow: 0 18px 50px rgba(31, 75, 38, 0.09);
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #23743b;
+  font-size: 28px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.auth-heading {
+  margin: 28px 0;
+  text-align: center;
+}
+
+.auth-eyebrow {
+  color: #36834a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.auth-heading h1 {
+  margin: 12px 0 8px;
+  font-size: clamp(25px, 5vw, 32px);
+}
+
+.auth-heading p {
+  margin: 0;
+  color: #718071;
+  line-height: 1.6;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.auth-label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.auth-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 0 14px;
+  border: 1px solid #d8e2d5;
+  border-radius: 12px;
+  color: #52815a;
+  background: var(--input-background, #ffffff);
+}
+
+.auth-input-wrap:focus-within {
+  border-color: #32884a;
+  box-shadow: 0 0 0 3px rgba(50, 136, 74, 0.12);
+}
+
+.auth-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  border: 0;
+  outline: 0;
+  color: var(--text-color, #263628);
+  background: transparent;
+  font: inherit;
+}
+
+.auth-input-wrap input::placeholder {
+  color: #9aa79a;
+}
+
+.auth-eye-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border: 0;
+  color: #638066;
+  background: transparent;
+  cursor: pointer;
+}
+
+.auth-submit {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.auth-message {
+  margin: 0;
+  padding: 12px;
+  border-radius: 10px;
+  color: #276d39;
+  background: #eaf6e9;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.auth-switch {
+  margin: 24px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  padding: 0;
+  border: 0;
+  color: #278040;
+  background: transparent;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.auth-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 0;
+  color: #7b897a;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 26px 20px;
+    border-radius: 18px;
+  }
+}
+
